@@ -113,6 +113,20 @@
   --sidebar-ring: oklch(0.488 0.243 264.376);
 }
 
+:root {
+  /* Custom variables for glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  
+  /* HUD colors */
+  --hud-primary: 217 91% 60%;
+  --hud-secondary: 262 83% 58%;
+  --hud-success: 142 71% 45%;
+  --hud-warning: 38 92% 50%;
+  --hud-error: 0 72% 51%;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -120,6 +134,78 @@
   body {
     @apply bg-background text-foreground;
   }
+  
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* Glassmorphism utility classes */
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+  
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.5);
+  }
+  
+  /* HUD elements */
+  .hud-border {
+    border: 1px solid hsl(var(--hud-primary) / 0.3);
+    box-shadow: 0 0 20px hsl(var(--hud-primary) / 0.2);
+  }
+  
+  .hud-glow {
+    box-shadow: 0 0 20px hsl(var(--hud-primary) / 0.4),
+                0 0 40px hsl(var(--hud-primary) / 0.2);
+  }
+  
+  .hud-text {
+    color: hsl(var(--hud-primary));
+    text-shadow: 0 0 10px hsl(var(--hud-primary) / 0.5);
+  }
+  
+  /* Animations */
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px hsl(var(--hud-primary) / 0.4);
+    }
+    50% {
+      box-shadow: 0 0 30px hsl(var(--hud-primary) / 0.6);
+    }
+  }
+  
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+  
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary) / 0.3);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary) / 0.5);
+  }
+  
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
   [type="button"]:not(:disabled),

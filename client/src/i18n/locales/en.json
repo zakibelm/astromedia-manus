@@ -1,0 +1,210 @@
+{
+  "common": {
+    "appName": "AstroMedia Creative Suite",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "agents": "Agents",
+    "workflows": "Workflows",
+    "creativeLab": "Creative Lab",
+    "commandCenter": "Command Center",
+    "prompts": "Prompts",
+    "brandSafety": "Brand Safety",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "welcome": "Welcome",
+    "signIn": "Sign In",
+    "signOut": "Sign Out"
+  },
+  "agents": {
+    "title": "Autonomous Agents",
+    "subtitle": "Manage your specialized AI agents",
+    "create": "Create Agent",
+    "edit": "Edit Agent",
+    "delete": "Delete Agent",
+    "name": "Name",
+    "role": "Role",
+    "description": "Description",
+    "modelPolicy": "Model Policy",
+    "defaultModel": "Default Model",
+    "systemPrompt": "System Prompt",
+    "inputs": "Inputs",
+    "outputs": "Outputs",
+    "stopConditions": "Stop Conditions",
+    "isActive": "Active",
+    "execute": "Execute",
+    "executions": "Executions",
+    "noAgents": "No agents created",
+    "createFirst": "Create your first agent to get started",
+    "rag": {
+      "title": "RAG Knowledge Base",
+      "addDocument": "Add Document",
+      "documents": "Documents",
+      "search": "Search Knowledge Base",
+      "noDocuments": "No documents added"
+    }
+  },
+  "workflows": {
+    "title": "Workflows",
+    "subtitle": "Orchestrate agent sequences",
+    "create": "Create Workflow",
+    "edit": "Edit Workflow",
+    "delete": "Delete Workflow",
+    "name": "Name",
+    "description": "Description",
+    "systemPrompt": "Global System Prompt",
+    "objective": "Objective",
+    "channels": "Channels",
+    "status": "Status",
+    "draft": "Draft",
+    "active": "Active",
+    "paused": "Paused",
+    "archived": "Archived",
+    "noWorkflows": "No workflows created",
+    "createFirst": "Create your first workflow to get started",
+    "wizard": {
+      "title": "Creation Wizard",
+      "step1": "Define Objective",
+      "step2": "Select Agents",
+      "step3": "Organize Flow",
+      "step4": "Configure Settings",
+      "dragAgent": "Drag an agent here",
+      "availableAgents": "Available Agents"
+    }
+  },
+  "creativeLab": {
+    "title": "Creative Lab",
+    "subtitle": "Multimodal Generation",
+    "studio": {
+      "title": "Studio",
+      "generateImage": "Generate Image",
+      "generateVideo": "Generate Video",
+      "prompt": "Prompt",
+      "model": "Model",
+      "settings": "Settings",
+      "width": "Width",
+      "height": "Height",
+      "duration": "Duration",
+      "style": "Style",
+      "seed": "Seed",
+      "generate": "Generate"
+    },
+    "nanoBanana": {
+      "title": "NanoBanana",
+      "subtitle": "Image-to-Image Morphing",
+      "uploadImage": "Upload Image",
+      "transform": "Transform",
+      "iterations": "Iterations"
+    },
+    "assets": {
+      "title": "Creative Assets",
+      "noAssets": "No assets created",
+      "download": "Download",
+      "validate": "Validate"
+    }
+  },
+  "commandCenter": {
+    "title": "Command Center",
+    "subtitle": "Real-time Monitoring",
+    "overview": "Overview",
+    "agents": "Agent Status",
+    "performance": "Performance",
+    "errors": "Errors",
+    "compliance": "Compliance",
+    "metrics": {
+      "totalExecutions": "Total Executions",
+      "successRate": "Success Rate",
+      "avgConfidence": "Average Confidence",
+      "avgTokens": "Average Tokens"
+    },
+    "telemetry": {
+      "title": "Telemetry",
+      "events": "Events",
+      "severity": "Severity",
+      "timestamp": "Timestamp"
+    }
+  },
+  "prompts": {
+    "title": "Prompt Templates",
+    "subtitle": "Manage your reusable prompts",
+    "create": "Create Template",
+    "edit": "Edit Template",
+    "name": "Name",
+    "description": "Description",
+    "template": "Template",
+    "variables": "Variables",
+    "category": "Category",
+    "isPublic": "Public",
+    "usageCount": "Usage Count",
+    "noPrompts": "No templates created"
+  },
+  "brandSafety": {
+    "title": "Brand Safety",
+    "subtitle": "Validation Rules",
+    "create": "Create Rule",
+    "edit": "Edit Rule",
+    "name": "Name",
+    "description": "Description",
+    "ruleType": "Rule Type",
+    "tone": "Tone",
+    "brand": "Brand",
+    "reputation": "Reputation",
+    "compliance": "Compliance",
+    "criteria": "Criteria",
+    "threshold": "Threshold",
+    "isActive": "Active",
+    "noRules": "No rules created"
+  },
+  "validation": {
+    "passed": "Validation Passed",
+    "failed": "Validation Failed",
+    "score": "Score",
+    "issues": "Issues Detected",
+    "recommendations": "Recommendations"
+  },
+  "models": {
+    "title": "AI Models",
+    "category": "Category",
+    "provider": "Provider",
+    "modality": "Modality",
+    "contextWindow": "Context Window",
+    "pricing": "Pricing"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "profile": "Profile",
+    "apiKeys": "API Keys",
+    "openrouterKey": "OpenRouter Key"
+  },
+  "errors": {
+    "generic": "An error occurred",
+    "networkError": "Network error",
+    "unauthorized": "Unauthorized",
+    "notFound": "Not found",
+    "validationError": "Validation error"
+  }
+}

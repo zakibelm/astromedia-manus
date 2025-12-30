@@ -1,0 +1,210 @@
+{
+  "common": {
+    "appName": "AstroMedia Creative Suite",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "import": "Importer",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "confirm": "Confirmer",
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "agents": "Agents",
+    "workflows": "Workflows",
+    "creativeLab": "Creative Lab",
+    "commandCenter": "Command Center",
+    "prompts": "Prompts",
+    "brandSafety": "Brand Safety",
+    "settings": "Paramètres"
+  },
+  "auth": {
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "welcome": "Bienvenue",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter"
+  },
+  "agents": {
+    "title": "Agents autonomes",
+    "subtitle": "Gérez vos agents spécialisés IA",
+    "create": "Créer un agent",
+    "edit": "Modifier l'agent",
+    "delete": "Supprimer l'agent",
+    "name": "Nom",
+    "role": "Rôle",
+    "description": "Description",
+    "modelPolicy": "Politique de modèle",
+    "defaultModel": "Modèle par défaut",
+    "systemPrompt": "Prompt système",
+    "inputs": "Entrées",
+    "outputs": "Sorties",
+    "stopConditions": "Conditions d'arrêt",
+    "isActive": "Actif",
+    "execute": "Exécuter",
+    "executions": "Exécutions",
+    "noAgents": "Aucun agent créé",
+    "createFirst": "Créez votre premier agent pour commencer",
+    "rag": {
+      "title": "Base de connaissances RAG",
+      "addDocument": "Ajouter un document",
+      "documents": "Documents",
+      "search": "Rechercher dans la base",
+      "noDocuments": "Aucun document ajouté"
+    }
+  },
+  "workflows": {
+    "title": "Workflows",
+    "subtitle": "Orchestrez des séquences d'agents",
+    "create": "Créer un workflow",
+    "edit": "Modifier le workflow",
+    "delete": "Supprimer le workflow",
+    "name": "Nom",
+    "description": "Description",
+    "systemPrompt": "Prompt système global",
+    "objective": "Objectif",
+    "channels": "Canaux",
+    "status": "Statut",
+    "draft": "Brouillon",
+    "active": "Actif",
+    "paused": "En pause",
+    "archived": "Archivé",
+    "noWorkflows": "Aucun workflow créé",
+    "createFirst": "Créez votre premier workflow pour commencer",
+    "wizard": {
+      "title": "Assistant de création",
+      "step1": "Définir l'objectif",
+      "step2": "Sélectionner les agents",
+      "step3": "Organiser le flux",
+      "step4": "Configurer les paramètres",
+      "dragAgent": "Glissez un agent ici",
+      "availableAgents": "Agents disponibles"
+    }
+  },
+  "creativeLab": {
+    "title": "Creative Lab",
+    "subtitle": "Génération multimodale",
+    "studio": {
+      "title": "Studio",
+      "generateImage": "Générer une image",
+      "generateVideo": "Générer une vidéo",
+      "prompt": "Prompt",
+      "model": "Modèle",
+      "settings": "Paramètres",
+      "width": "Largeur",
+      "height": "Hauteur",
+      "duration": "Durée",
+      "style": "Style",
+      "seed": "Seed",
+      "generate": "Générer"
+    },
+    "nanoBanana": {
+      "title": "NanoBanana",
+      "subtitle": "Morphing image-to-image",
+      "uploadImage": "Télécharger une image",
+      "transform": "Transformer",
+      "iterations": "Itérations"
+    },
+    "assets": {
+      "title": "Assets créatifs",
+      "noAssets": "Aucun asset créé",
+      "download": "Télécharger",
+      "validate": "Valider"
+    }
+  },
+  "commandCenter": {
+    "title": "Command Center",
+    "subtitle": "Monitoring temps réel",
+    "overview": "Vue d'ensemble",
+    "agents": "État des agents",
+    "performance": "Performance",
+    "errors": "Erreurs",
+    "compliance": "Conformité",
+    "metrics": {
+      "totalExecutions": "Exécutions totales",
+      "successRate": "Taux de succès",
+      "avgConfidence": "Confiance moyenne",
+      "avgTokens": "Tokens moyens"
+    },
+    "telemetry": {
+      "title": "Télémétrie",
+      "events": "Événements",
+      "severity": "Sévérité",
+      "timestamp": "Horodatage"
+    }
+  },
+  "prompts": {
+    "title": "Templates de prompts",
+    "subtitle": "Gérez vos prompts réutilisables",
+    "create": "Créer un template",
+    "edit": "Modifier le template",
+    "name": "Nom",
+    "description": "Description",
+    "template": "Template",
+    "variables": "Variables",
+    "category": "Catégorie",
+    "isPublic": "Public",
+    "usageCount": "Utilisations",
+    "noPrompts": "Aucun template créé"
+  },
+  "brandSafety": {
+    "title": "Brand Safety",
+    "subtitle": "Règles de validation",
+    "create": "Créer une règle",
+    "edit": "Modifier la règle",
+    "name": "Nom",
+    "description": "Description",
+    "ruleType": "Type de règle",
+    "tone": "Ton",
+    "brand": "Marque",
+    "reputation": "Réputation",
+    "compliance": "Conformité",
+    "criteria": "Critères",
+    "threshold": "Seuil",
+    "isActive": "Active",
+    "noRules": "Aucune règle créée"
+  },
+  "validation": {
+    "passed": "Validation réussie",
+    "failed": "Validation échouée",
+    "score": "Score",
+    "issues": "Problèmes détectés",
+    "recommendations": "Recommandations"
+  },
+  "models": {
+    "title": "Modèles IA",
+    "category": "Catégorie",
+    "provider": "Fournisseur",
+    "modality": "Modalité",
+    "contextWindow": "Fenêtre de contexte",
+    "pricing": "Tarification"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "theme": "Thème",
+    "profile": "Profil",
+    "apiKeys": "Clés API",
+    "openrouterKey": "Clé OpenRouter"
+  },
+  "errors": {
+    "generic": "Une erreur s'est produite",
+    "networkError": "Erreur réseau",
+    "unauthorized": "Non autorisé",
+    "notFound": "Non trouvé",
+    "validationError": "Erreur de validation"
+  }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `creative_assets` MODIFY COLUMN `url` text;
